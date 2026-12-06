@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Haven Bakery — Freshly Baked Daily</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥐</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Haven Bakery — artisanal sourdough, pastries, and coffee baked fresh daily in Downtown.">
+  <meta name="theme-color" content="#FFF7EF">
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="header-inner">
+      <div class="wordmark">Haven<span>Bakery</span></div>
+      <nav class="nav">
+        <a class="nav-link is-current" href="#menu">Menu</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#reserve">Reserve</a>
+        <a class="nav-link" href="#visit">Visit</a>
+        <a class="nav-link" href="#blog">Blog</a>
+        <a class="nav-link" href="#reviews">Reviews</a>
+      </nav>
+      <button class="hamburger" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1>Freshly Baked <em>Daily</em></h1>
+          <p>Artisanal sourdough, buttery croissants, and slow-roasted coffee — all made in-house since 2024.</p>
+          <div class="hero-actions">
+            <button class="btn btn--primary">Reserve a Table</button>
+            <button class="btn btn--ghost">View Menu</button>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <div class="tile tile--a">
+            <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Almond Croissant" role="img">
+              <path d="M0,0h400v420C200,500,0,460,0,420Z" fill="#FFF8F0"/>
+              <path d="M0,280 L80,310 L160,280 L340,320 L400,350Z" fill="#F5E9DD"/>
+              <path d="M80,310 L200,360 L320,310Z" fill="#FFF0E6"/>
+              <circle cx="200" cy="180" r="55" fill="#E3B99D" opacity=".85"/>
+              <ellipse cx="200" cy="200" rx="50" ry="30" fill="#FBE9E7"/>
+              <circle cx="140" cy="150" r="18" fill="#B58369"/>
+              <circle cx="230" cy="140" r="20" fill="#B58369"/>
+              <path d="M200,180 L260,220 L280,190 L300,225" fill="none" stroke="#E3B99D" stroke-width="10" stroke-linecap="round"/>
+            </svg>
+            <span class="art-chip">Almond Croissant</span>
+          </div>
+          <div class="tile tile--b">
+            <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Sourdough Loaf" role="img">
+              <path d="M0,0h400v430C200,500,0,460,0,430Z" fill="#FFF8F0"/>
+              <path d="M40,120 L120,150 L220,120 L360,170" fill="#EFE3D9"/>
+              <path d="M80,150 L180,200 L280,150Z" fill="#EEE2D8"/>
+              <path d="M0,300 L400,300" fill="none" stroke="#8E6E5A" stroke-width="4"/>
+              <path d="M0,380 L400,380" fill="none" stroke="#8E6E5A" stroke-width="4"/>
+              <g fill="#D4B38B">
+                <circle cx="90" cy="220" r="14"/><circle cx="210" cy="200" r="11"/><circle cx="330" cy="230" r="15"/>
+                <circle cx="120" cy="320" r="12"/><circle cx="280" cy="310" r="14"/>
+              </g>
+            </svg>
+            <span class="art-chip">Sourdough Loaf</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu">
+      <div class="wrap">
+        <div class="menu-tabs">
+          <button class="menu-tab" role="tab" aria-selected="true">Pastries</button>
+          <button class="menu-tab" role="tab" aria-selected="false">Breads</button>
+          <button class="menu-tab" role="tab" aria-selected="false">Cakes</button>
+          <button class="menu-tab" role="tab" aria-selected="false">Drinks</button>
+        </div>
+
+        <div class="menu-grid" role="tablist">
+          <!-- Pastries -->
+          <div class="menu-item is-in" role="tabpanel">
+            <div class="menu-item__media" style="background:#FBE9E7;">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Almond Croissant" role="img">
+                <path d="M0,0h400v250L200,300L0,250Z" fill="#FFF8F0"/>
+                <path d="M0,160 L70,180 L140,160 L340,190 L400,220Z" fill="#F5E9DD"/>
+                <circle cx="200" cy="110" r="40" fill="#E3B99D" opacity=".8"/>
+                <ellipse cx="200" cy="120" rx="35" ry="22" fill="#FBE9E7"/>
+                <circle cx="140" cy="90" r="14" fill="#B58369"/>
+                <circle cx="230" cy="85" r="15" fill="#B58369"/>
+              </svg>
+              <span class="art-chip">Almond Croissant</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__head">
+                <h3 class="menu-item__name">Almond Croissant</h3>
+                <span class="menu-item__price">$6.50</span>
+              </div>
+              <p class="menu-item__desc">Buttery laminated croissant filled with almond cream and topped with slivered almonds.</p>
+              <div class="menu-item__tags">
+                <span class="tag tag--v">Vegetarian</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item is-in" role="tabpanel">
+            <div class="menu-item__media" style="background:#FBE9E7;">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Blueberry Scone" role="img">
+                <path d="M0,0h400v230L180,300L0,240Z" fill="#FFF8F0"/>
+                <path d="M0,140 L70,160 L180,140 L280,170 L400,180Z" fill="#F5E9DD"/>
+                <circle cx="150" cy="130" r="35" fill="#F8E0E0"/>
+                <circle cx="250" cy="150" r="30" fill="#F8E0E0"/>
+                <circle cx="320" cy="115" r="28" fill="#F8E0E0"/>
+                <g fill="#4A3C32"><circle cx="150" cy="130" r="5"/><circle cx="255" cy="145" r="4"/><circle cx="325" cy="110" r="5"/><circle cx="160" cy="120" r="4"/><circle cx="260" cy="160" r="5"/></g>
+              </svg>
+              <span class="art-chip">Blueberry Scone</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__head">
+                <h3 class="menu-item__name">Blueberry Scone</h3>
+                <span class="menu-item__price">$5.75</span>
+              </div>
+              <p class="menu-item__desc">Fresh blueberries folded into a tender scone, finished with lemon zest.</p>
+              <div class="menu-item__tags">
+                <span class="tag tag--v">Vegetarian</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item is-in" role="tabpanel">
+            <div class="menu-item__media" style="background:#FBE9E7;">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Pain au Chocolat" role="img">
+                <path d="M0,0h400v230L200,300L0,220Z" fill="#FFF8F0"/>
+                <path d="M40,100 L120,130 L220,100 L320,130 L400,110Z" fill="#EFE3D9"/>
+                <path d="M80,130 L160,170 L240,130 L320,170Z" fill="#EEE2D8"/>
+                <rect x="60" y="130" width="40" height="70" rx="6" fill="#5B3A29"/>
+                <rect x="140" y="130" width="40" height="70" rx="6" fill="#5B3A29"/>
+                <rect x="220" y="130" width="40" height="70" rx="6" fill="#5B3A29"/>
+                <rect x="300" y="130" width="40" height="70" rx="6" fill="#5B3A29"/>
+              </svg>
+              <span class="art-chip">Pain au Chocolat</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__head">
+                <h3 class="menu-item__name">Pain au Chocolat</h3>
+                <span class="menu-item__price">$5.95</span>
+              </div>
+              <p class="menu-item__desc">Rich dark chocolate encased in buttery, flaky laminated dough.</p>
+              <div class="menu-item__tags">
+                <span class="tag tag--v">Vegetarian</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Breads -->
+          <div class="menu-item hidden" role="tabpanel">
+            <div class="menu-item__media" style="background:#FBE9E7;">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Sourdough Loaf" role="img">
+                <path d="M0,0h400v230L200,300L0,220Z" fill="#FFF8F0"/>
+                <path d="M30,90 L90,110 L160,90 L310,120 L400,100Z" fill="#EFE3D9"/>
+                <path d="M60,110 L130,150 L200,110 L270,150Z" fill="#EEE2D8"/>
+                <path d="M0,200 L400,200" fill="none" stroke="#8E6E5A" stroke-width="4"/>
+                <g fill="#D4B38B"><circle cx="70" cy="160" r="11"/><circle cx="150" cy="150" r="9"/><circle cx="250" cy="170" r="12"/></g>
+              </svg>
+              <span class="art-chip">Sourdough Loaf</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__head">
+                <h3 class="menu-item__name">Sourdough Loaf</h3>
+                <span class="menu-item__price">$8.95</span>
+              </div>
+              <p class="menu-item__desc">Wild-fermented sourdough with a 24-hour proof and a crackling crust.</p>
+              <div class="menu-item__tags">
+                <span class="tag tag--gf">Gluten Free</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item hidden" role="tabpanel">
+            <div class="menu-item__media" style="background:#FBE9E7;">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Whole Grain Bread" role="img">
+                <path d="M0,0h400v230L190,300L0,210Z" fill="#FFF8F0"/>
+                <path d="M20,100 L80,120 L150,100 L290,130 L400,110Z" fill="#EFE3D9"/>
+                <path d="M50,120 L120,160 L190,120 L260,160Z" fill="#EEE2D8"/>
+                <g fill="#D4B38B"><circle cx="80" cy="170" r="10"/><circle cx="160" cy="160" r="8"/><circle cx="270" cy="175" r="11"/><circle cx="340" cy="165" r="10"/></g>
+              </svg>
+              <span class="art-chip">Whole Grain</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__head">
+                <h3 class="menu-item__name">Whole Grain Seeded</h3>
+                <span class="menu-item__price">$7.50</span>
+              </div>
+              <p class="menu-item__desc">Hearty whole grain loaf topped with sunflower and pumpkin seeds.</p>
+            </div>
+          </div>
+
+          <!-- Cakes -->
+          <div class="menu-item hidden" role="tabpanel">
+            <div class="menu-item__media" style="background:#FBE9E7;">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Lemon Raspberry Cake" role="img">
+                <path d="M0,0h400v220L200,300L0,200Z" fill="#FFF8F0"/>
+                <path d="M0,120 L400,120" fill="none" stroke="#FCE4B0" stroke-width="14"/>
+                <path d="M0,190 L400,190" fill="none" stroke="#FDE884" stroke-width="14"/>
+                <circle cx="200" cy="90" r="55" fill="#FED770"/>
+                <circle cx="200" cy="180" r="50" fill="#FEBF36"/>
+                <g fill="#E53935" opacity=".85"><circle cx="180" cy="170" r="9"/><circle cx="210" cy="175" r="8"/><circle cx="230" cy="165" r="7"/><circle cx="190" cy="160" r="6"/></g>
+              </svg>
+              <span class="art-chip">Lemon Raspberry Cake</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__head">
+                <h3 class="menu-item__name">Lemon Raspberry Cake</h3>
+                <span class="menu-item__price">$9.50</span>
+              </div>
+              <p class="menu-item__desc">Bright lemon cake layered with fresh raspberry buttercream.</p>
+              <div class="menu-item__tags">
+                <span class="tag tag--v">Vegetarian</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Drinks -->
+          <div class="menu-item hidden" role="tabpanel">
+            <div class="menu-item__media" style="background:#FBE9E7;">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Cold Brew Coffee" role="img">
+                <path d="M0,0h400v220L200,300L0,200Z" fill="#FFF8F0"/>
+                <rect x="60" y="120" width="80" height="100" rx="8" fill="#D2B48C"/>
+                <rect x="260" y="120" width="80" height="100" rx="8" fill="#D2B48C"/>
+                <path d="M0,170 L400,170" fill="none" stroke="#5B3A29" stroke-width="4"/>
+                <g fill="#5B3A29"><circle cx="100" cy="200" r="6"/><circle cx="140" cy="200" r="7"/><circle cx="300" cy="200" r="6"/><circle cx="340" cy="200" r="7"/></g>
+              </svg>
+              <span class="art-chip">Cold Brew</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__head">
+                <h3 class="menu-item__name">Cold Brew Coffee</h3>
+                <span class="menu-item__price">$4.75</span>
+              </div>
+              <p class="menu-item__desc">Smooth 12-hour cold brew, served black over ice.</p>
+            </div>
+          </div>
+
+          <div class="menu-item hidden" role="tabpanel">
+            <div class="menu-item__media" style="background:#FBE9E7;">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Chai Latte" role="img">
+                <path d="M0,0h400v220L200,300L0,200Z" fill="#FFF8F0"/>
+                <path d="M50,90 L140,160 L220,90 L310,160 L400,130Z" fill="#FFF0E0"/>
+                <circle cx="150" cy="160" r="35" fill="#F5E0A8"/>
+                <circle cx="250" cy="180" r="32" fill="#F5E0A8"/>
+                <g fill="#5B3A29" opacity=".25"><circle cx="145" cy="155" r="5"/><circle cx="255" cy="175" r="5"/><circle cx="155" cy="170" r="4"/></g>
+              </svg>
+              <span class="art-chip">Chai Latte</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__head">
+                <h3 class="menu-item__name">Chai Latte</h3>
+                <span class="menu-item__price">$5.25</span>
+              </div>
+              <p class="menu-item__desc">Spiced tea with steamed oat milk, dusted with cinnamon.</p>
+              <div class="menu-item__tags">
+                <span class="tag tag--l">Contains Dairy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">From the Oven</span>
+          <h2>Moments at Haven</h2>
+          <p>Fresh pastries, warm loaves, and the hum of the morning.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item" aria-label="Almond Croissant">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Almond Croissant" role="img">
+              <path d="M0,0h400v230L200,300L0,240Z" fill="#FFF8F0"/>
+              <path d="M0,160 L60,180 L130,160 L300,190 L400,210Z" fill="#F5E9DD"/>
+              <circle cx="200" cy="100" r="42" fill="#E3B99D" opacity=".85"/>
+              <ellipse cx="200" cy="110" rx="38" ry="24" fill="#FBE9E7"/>
+              <circle cx="140" cy="85" r="15" fill="#B58369"/>
+              <circle cx="235" cy="75" r="16" fill="#B58369"/>
+            </svg>
+            <figcaption>Almond Croissant</figcaption>
+          </figure>
+
+          <figure class="gallery-item" aria-label="Blueberry Scone">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Blueberry Scone" role="img">
+              <path d="M0,0h400v230L190,300L0,230Z" fill="#FFF8F0"/>
+              <path d="M0,140 L70,160 L190,140 L290,170 L400,180Z" fill="#F5E9DD"/>
+              <circle cx="150" cy="130" r="38" fill="#F8E0E0"/>
+              <circle cx="260" cy="150" r="33" fill="#F8E0E0"/>
+              <circle cx="330" cy="115" r="30" fill="#F8E0E0"/>
+              <g fill="#4A3C32"><circle cx="155" cy="128" r="5"/><circle cx="265" cy="148" r="4"/><circle cx="335" cy="110" r="5"/></g>
+            </svg>
+            <figcaption>Blueberry Scone</figcaption>
+          </figure>
+
+          <figure class="gallery-item" aria-label="Pain au Chocolat">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Pain au Chocolat" role="img">
+              <path d="M0,0h400v230L200,300L0,220Z" fill="#FFF8F0"/>
+              <path d="M50,90 L130,120 L210,90 L290,120 L400,100Z" fill="#EFE3D9"/>
+              <path d="M90,120 L170,160 L250,120 L330,160Z" fill="#EEE2D8"/>
+              <rect x="70" y="120" width="42" height="70" rx="7" fill="#5B3A29"/>
+              <rect x="150" y="120" width="42" height="70" rx="7" fill="#5B3A29"/>
+              <rect x="230" y="120" width="42" height="70" rx="7" fill="#5B3A29"/>
+              <rect x="310" y="120" width="42" height="70" rx="7" fill="#5B3A29"/>
+            </svg>
+            <figcaption>Pain au Chocolat</figcaption>
+          </figure>
+
+          <figure class="gallery-item" aria-label="Sourdough Loaf">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Sourdough Loaf" role="img">
+              <path d="M0,0h400v230L200,300L0,220Z" fill="#FFF8F0"/>
+              <path d="M30,90 L90,110 L160,90 L310,120 L400,100Z" fill="#EFE3D9"/>
+              <path d="M60,110 L130,150 L200,110 L270,150Z" fill="#EEE2D8"/>
+              <path d="M0,200 L400,200" fill="none" stroke="#8E6E5A" stroke-width="4"/>
+              <g fill="#D4B38B"><circle cx="70" cy="160" r="11"/><circle cx="150" cy="150" r="9"/><circle cx="250" cy="170" r="12"/></g>
+            </svg>
+            <figcaption>Sourdough Loaf</figcaption>
+          </figure>
+
+          <figure class="gallery-item" aria-label="Whole Grain Bread">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Whole Grain Bread" role="img">
+              <path d="M0,0h400v230L190,300L0,210Z" fill="#FFF8F0"/>
+              <path d="M20,100 L80,120 L150,100 L290,130 L400,110Z" fill="#EFE3D9"/>
+              <path d="M50,120 L120,160 L190,120 L260,160Z" fill="#EEE2D8"/>
+              <g fill="#D4B38B"><circle cx="80" cy="170" r="10"/><circle cx="160" cy="160" r="8"/><circle cx="270" cy="175" r="11"/><circle cx="340" cy="165" r="10"/></g>
+            </svg>
+            <figcaption>Whole Grain</figcaption>
+          </figure>
+
+          <figure class="gallery-item" aria-label="Lemon Raspberry Cake">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" aria-label="Lemon Raspberry Cake" role="img">
+              <path d="M0,0h400v220L200,300L0,200Z" fill="#FFF8F0"/>
+              <path d="M0,120 L400,120" fill="none" stroke="#FCE4B0" stroke-width="14"/>
+              <path d="M0,190 L400,190" fill="none" stroke="#FDE884" stroke-width="14"/>
+              <circle cx="200" cy="90" r="55" fill="#FED770"/>
+              <circle cx="200" cy="180" r="50" fill="#FEBF36"/>
+              <g fill="#E53935" opacity=".85"><circle cx="180" cy="170" r="9"/><circle cx="210" cy="175" r="8"/><circle cx="230" cy="165" r="7"/><circle cx="190" cy="160" r="6"/></g>
+            </svg>
+            <figcaption>Lemon Raspberry Cake</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">Our Story</span>
+          <h2>Freshly Baked Daily</h2>
+          <p>We believe bread is more than just food — it's a craft. Our sourdough is fermented for 24 hours, our croissants are laminated with European butter, and our coffee beans are roasted in small batches. Every item in our bakery is made fresh daily, using only the finest ingredients.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-post">
+            <div class="blog-post__meta">June 15, 2026 • by Admin</div>
+            <h3>Why Sourdough is Better for Digestion</h3>
+            <p>Traditional sourdough fermentation breaks down gluten and phytic acid, making it easier to digest than regular bread. The natural fermentation process creates beneficial bacteria that support gut health.</p>
+            <p class="read-more">Read more →</p>
+          </article>
+
+          <article class="blog-post">
+            <div class="blog-post__meta">May 30, 2026 • by Admin</div>
+            <h3>How to Make Perfect Croissants at Home</h3>
+            <p>Croissants are all about lamination — folding butter into dough repeatedly to create layers. The key is keeping your butter block at the perfect temperature. We recommend European-style butter with at least 82% butterfat content.</p>
+            <p class="read-more">Read more →</p>
+          </article>
+
+          <article class="blog-post">
+            <div class="blog-post__meta">April 15, 2026 • by Admin</div>
+            <h3>Our Baker's Top 5 Tips for Home Bakers</h3>
+            <p>Measure ingredients by weight, not volume. Use room temperature butter and eggs. Let dough rest at room temperature for 30 minutes before shaping.</p>
+            <p class="read-more">Read more →</p>
+          </article>
+
+          <article class="blog-post">
+            <div class="blog-post__meta">March 10, 2026 • by Admin</div>
+            <h3>The Secret to Perfect Sourdough Starter</h3>
+            <p>Our starter is fed daily with equal parts flour and water, kept at 75°F for optimal fermentation. Consistency is key — feed it at the same time every day.</p>
+            <p class="read-more">Read more →</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">What Our Customers Say</span>
+          <h2>What Our Customers Say</h2>
+          <p>We love hearing from our regulars! Here are some of the kind words we've received from our valued customers:</p>
+        </div>
+
+        <div class="reviews-grid">
+          <figure class="review" aria-label="Review by Priya Sharma">
+            <blockquote class="review-quote">
+              "The almond croissant was absolutely divine — flaky, buttery, and perfectly sweet. I've tried many bakeries in the city, but this one is truly special."
+            </blockquote>
+            <span class="review__stars">★★★★★</span>
+            <figcaption>
+              <span class="review__avatar">P</span>
+              <div class="review__who">
+                <p class="review__name">Priya Sharma</p>
+                <p class="review__date">June 10, 2026</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="review" aria-label="Review by Rajiv Mehta">
+            <blockquote class="review-quote">
+              "The sourdough loaf was absolutely perfect — crusty on the outside, soft and airy inside. The delivery was prompt and the packaging was excellent."
+            </blockquote>
+            <span class="review__stars">★★★★☆</span>
+            <figcaption>
+              <span class="review__avatar">R</span>
+              <div class="review__who">
+                <p class="review__name">Rajiv Mehta</p>
+                <p class="review__date">May 28, 2026</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="review" aria-label="Review by Aisha Khan">
+            <blockquote class="review-quote">
+              "The croissant was absolutely divine — flaky, buttery, and perfectly sweet. Truly special bakery."
+            </blockquote>
+            <span class="review__stars">★★★★★</span>
+            <figcaption>
+              <span class="review__avatar">A</span>
+              <div class="review__who">
+                <p class="review__name">Aisha Khan</p>
+                <p class="review__date">May 15, 2026</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="review" aria-label="Review by Sarah Johnson">
+            <blockquote class="review-quote">
+              "Best sourdough in town! The 24-hour proof really shows in the flavor and texture."
+            </blockquote>
+            <span class="review__stars">★★★★★</span>
+            <figcaption>
+              <span class="review__avatar">S</span>
+              <div class="review__who">
+                <p class="review__name">Sarah Johnson</p>
+                <p class="review__date">May 5, 2026</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="reviews-note">Want to share your experience? Tell us about your visit at <a href="mailto:hello@havenbakery.com">hello@havenbakery.com</a>.</p>
+      </div>
+    </section>
+
+    <!-- Reserve -->
+    <section id="reserve">
+      <div class="wrap reserve-panel">
+        <div class="reserve-aside section-head">
+          <span class="eyebrow">Book a Table</span>
+          <h2>Reserve Your Seat</h2>
+          <p>Join us for morning pastries or afternoon coffee. Parties of 6+ are seated on request.</p>
+          <ul class="reserve-notes">
+            <li><span class="bullet">✓</span><strong>Confirmations</strong> sent same day by phone.</li>
+            <li><span class="bullet">✓</span><strong>Changes</strong> welcome up to 24 hours ahead.</li>
+          </ul>
+        </div>
+
+        <form class="reserve-form" id="reserveForm" aria-live="polite">
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" min="" required>
+            </div>
+            <div class="field">
+              <label for="time">Time</label>
+              <input type="time" id="time" name="time" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="party">Party size</label>
+            <div class="party" role="group" aria-label="Party size">
+              <button type="button" value="2" aria-pressed="true">2</button>
+              <button type="button" value="3">3</button>
+              <button type="button" value="4">4</button>
+              <button type="button" value="5">5</button>
+              <button type="button" value="6">6</button>
+              <button type="button" value="8">8</button>
+              <button type="button" value="10">10</button>
+              <button type="button" value="12">12</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Allergies or special requests"></textarea>
+          </div>
+          <button type="submit" class="form-submit">Reserve Table</button>
+        </form>
+
+        <div class="form-success" hidden>
+          <h3>Reservation confirmed!</h3>
+          <p>Thank you for reserving with Haven Bakery.</p>
+          <dl>
+            <dt>Name</dt><dd id="confirmationName"></dd>
+            <dt>Phone</dt><dd id="confirmationPhone"></dd>
+            <dt>Party of</dt><dd id="confirmationParty"></dd>
+          </dl>
+          <button type="button">Book Another</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit -->
+    <section id="visit">
+      <div class="wrap visit-grid">
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">Find Us</span>
+            <h2>Visit Us</h2>
+          </div>
+          <table class="hours">
+            <caption>Hours</caption>
+            <thead>
+              <tr><th>Day</th><th>Hours</th></tr>
+            </thead>
+            <tbody>
+              <tr class="is-today"><td>Today</td><td>Open until 8 PM</td></tr>
+              <tr><td>Mon</td><td>8 AM – 6 PM</td></tr>
+              <tr><td>Tue</td><td>8 AM – 6 PM</td></tr>
+              <tr><td>Wed</td><td>8 AM – 4 PM</td></tr>
+              <tr><td>Thu</td><td>8 AM – 8 PM</td></tr>
+              <tr><td>Fri</td><td>8 AM – 9 PM</td></tr>
+              <tr><td>Sat</td><td>9 AM – 9 PM</td></tr>
+              <tr><td>Sun</td><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <button class="map-link" role="button" tabindex="0" aria-label="Search Haven Bakery location on maps">
+            123 Main Street, Downtown
+            <span>📍</span>
+          </button>
+        </div>
+
+        <div class="visit-card">
+          <h3>Haven Bakery</h3>
+          <address>
+            123 Main Street<br>
+            Downtown<br>
+            Open today until 8 PM
+          </address>
+          <button class="map-link" role="button" tabindex="0" aria-label="Search Haven Bakery location on maps">
+            Open in Maps
+            <span>📍</span>
+          </button>
+          <ul class="contact-list">
+            <li><em>Call</em> <a href="tel:+15550100">+1 (555) 010-00</a></li>
+            <li><em>Email</em> <a href="mailto:hello@havenbakery.com">hello@havenbakery.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="to-top" aria-label="Back to top">↑</button>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <div class="wordmark">Haven<span>Bakery</span></div>
+        <p>Artisanal sourdough, pastries, and coffee baked fresh daily in Downtown.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#pastries">Pastries</a></li>
+          <li><a href="#breads">Breads</a></li>
+          <li><a href="#cakes">Cakes</a></li>
+          <li><a href="#drinks">Drinks</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon–Thu: 8 AM – 6 PM</li>
+          <li>Fri: 8 AM – 9 PM</li>
+          <li>Sat: 9 AM – 9 PM</li>
+          <li>Sun: Closed</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+15550100">+1 (555) 010-00</a></li>
+          <li><a href="mailto:hello@havenbakery.com">hello@havenbakery.com</a></li>
+          <li>123 Main Street, Downtown</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-base">
+      <p>Haven Bakery · Built with care · 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    /* ---------- Date min for reservation ---------- */
+    (function () {
+      var dateInput = document.getElementById('date');
+      if (dateInput) {
+        var today = new Date();
+        var y = today.getFullYear();
+        var m = String(today.getMonth() + 1).padStart(2, '0');
+        var d = String(today.getDate()).padStart(2, '0');
+        dateInput.min = y + '-' + m + '-' + d;
+      }
+    })();
+
+    /* ---------- Mobile nav toggle ---------- */
+    (function () {
+      var btn = document.querySelector('.hamburger');
+      var nav = document.querySelector('.nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', !open);
+        nav.classList.toggle('is-open');
+      });
+    })();
+
+    /* ---------- Menu tabs (ARIA) ---------- */
+    (function () {
+      var tabs = document.querySelectorAll('.menu-tab');
+      var panels = document.querySelectorAll('.menu-item');
+      tabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+          panels.forEach(function (p) {
+            p.setAttribute('role', 'presentation');
+            p.hidden = true;
+          });
+          tab.setAttribute('aria-selected', 'true');
+          var panel = panels[index];
+          panel.hidden = false;
+        });
+      });
+    })();
+
+    /* ---------- Reservation form ---------- */
+    (function () {
+      var form = document.getElementById('reserveForm');
+      var success = document.querySelector('.form-success');
+      if (!form || !success) return;
+
+      var partyButtons = form.querySelectorAll('.party button');
+      partyButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          partyButtons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+          btn.setAttribute('aria-pressed', 'true');
+        });
+      });
+
+      function clearErrors() {
+        form.querySelectorAll('.field.has-error').forEach(function (f) {
+          f.classList.remove('has-error');
+        });
+      }
+
+      function showError(fieldEl, message) {
+        fieldEl.classList.add('has-error');
+        var err = fieldEl.querySelector('.field-error');
+        if (!err) {
+          err = document.createElement('span');
+          err.className = 'field-error';
+          fieldEl.appendChild(err);
+        }
+        err.textContent = message;
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        clearErrors();
+
+        var name = form.name.value.trim();
+        var phone = form.phone.value.trim();
+        var date = form.date.value;
+        var time = form.time.value;
+        var activeParty = form.querySelector('.party button[aria-pressed="true"]');
+        var party = activeParty ? activeParty.value : null;
+
+        var invalid = false;
+        if (!name) { showError(form.name.parentElement, 'Name is required'); invalid = true; }
+        if (!phone) { showError(form.phone.parentElement, 'Phone is required'); invalid = true; }
+        if (!date) { showError(form.date.parentElement, 'Date is required'); invalid = true; }
+        if (!time) { showError(form.time.parentElement, 'Time is required'); invalid = true; }
+
+        var today = new Date();
+        today.setHours(0, 0, 0, 0);
+        if (date && new Date(date) < today) {
+          showError(form.date.parentElement, 'Date cannot be in the past');
+          invalid = true;
+        }
+        if (!party || parseInt(party) < 1 || parseInt(party) > 12) {
+          showError(form.querySelector('.party').parentElement, 'Party size must be between 1 and 12');
+          invalid = true;
+        }
+        if (invalid) return;
+
+        form.hidden = true;
+        success.hidden = false;
+        success.querySelector('#confirmationName').textContent = name;
+        success.querySelector('#confirmationPhone').textContent = phone;
+        success.querySelector('#confirmationParty').textContent = party;
+      });
+
+      success.querySelector('button').addEventListener('click', function () {
+        success.hidden = true;
+        form.hidden = false;
+        form.reset();
+        form.querySelector('.party button[aria-pressed="true"]').setAttribute('aria-pressed', 'true');
+        clearErrors();
+        document.getElementById('date').value = '';
+        document.getElementById('time').value = '';
+      });
+    })();
+
+    /* ---------- Section scroll highlight ---------- */
+    (function () {
+      var sections = document.querySelectorAll('section[id]');
+      var links = document.querySelectorAll('.nav-link');
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            var id = entry.target.getAttribute('id');
+            links.forEach(function (link) {
+              link.classList.toggle('is-current', link.getAttribute('href') === '#' + id);
+            });
+          }
+        });
+      }, { rootMargin: '-10% 0px -80% 0px' });
+      sections.forEach(function (s) { observer.observe(s); });
+    })();
+
+    /* ---------- Back to top ---------- */
+    (function () {
+      var btn = document.querySelector('.to-top');
+      if (!btn) return;
+      window.addEventListener('scroll', function () {
+        btn.classList.toggle('is-visible', window.scrollY > 300);
+      });
+      btn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    })();
+  </script>
+</body>
+</html>
